@@ -46,7 +46,7 @@ scatterplot3d: 3D Scatter Plot
 colorspace: Colorspace Manipulation
 
 ***
-Developed by Ashoka Polpitiya
+Developed by Ashoka Polpitiya <br>
 E-mail: ashoka.pol @ gmail.com
 ***
 License Agreement
