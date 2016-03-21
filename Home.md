@@ -21,7 +21,8 @@ ANOVA (multi-way, unbalanced, random effects)
 Heatmaps with Hierarchical and K-means cluster options
 Dependencies:
 
-**Inferno** depends on the following:<br>
+**Inferno** depends on the following:
+ 
 1. MS Windows OS with .NET 2.0 framework 
 2. R Statistical Environment (http://www.r-project.org/) 
 3. statconnDCOM server (http://rcom.univie.ac.at)
