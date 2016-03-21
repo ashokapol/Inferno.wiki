@@ -2,6 +2,9 @@
 
 **Inferno** can perform various downstream analyses on large scale datasets from proteomics and microarrays.
 
+Source code for **Inferno** is hosted on Github here: 
+https://github.com/ashokapol/inferno4proteomics
+
 Among many features of **Inferno** are:
 
 A set of diagnostic plots (Histograms, boxplots, correlation plots, qq-plots, peptide-protein rollup plots, MA plots, PCA plots, etc).
