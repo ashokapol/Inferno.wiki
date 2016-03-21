@@ -7,18 +7,19 @@ https://github.com/ashokapol/inferno4proteomics
 
 Among many features of **Inferno** are:
 
-A set of diagnostic plots (Histograms, boxplots, correlation plots, qq-plots, peptide-protein rollup plots, MA plots, PCA plots, etc).
-Log transforming.
-Rolling up to proteins (3 methods are available).
-LOESS normalization
-Linear Regression Normalization
-Mean Centering
-Median Absolute Deviation (MAD) Adjustment across datasets
-Quantile Normalization
-Principal Component Analysis
-Partial Least Squares Analysis
-ANOVA (multi-way, unbalanced, random effects)
-Heatmaps with Hierarchical and K-means cluster options
+* A set of diagnostic plots (Histograms, boxplots, correlation plots, qq-plots, peptide-protein rollup plots, MA plots, PCA plots, etc).
+* Log transforming.
+* Rolling up to proteins (3 methods are available).
+* LOESS normalization
+* Linear Regression Normalization
+* Mean Centering
+* Median Absolute Deviation (MAD) Adjustment across datasets
+* Quantile Normalization
+* Principal Component Analysis
+* Partial Least Squares Analysis
+* ANOVA (multi-way, unbalanced, random effects)
+* Heatmaps with Hierarchical and K-means cluster options
+
 Dependencies:
 
 **Inferno** depends on the following:
