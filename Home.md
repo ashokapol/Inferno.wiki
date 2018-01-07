@@ -1,6 +1,6 @@
 # Inferno for Proteomics
 
-**Inferno** can perform various downstream analyses on large scale datasets from proteomics and microarrays.
+**Inferno** can perform various downstream analyses on large scale datasets from proteomics and genomics experiments.
 
 Source code for **Inferno** is hosted on Github here: 
 https://github.com/ashokapol/inferno4proteomics
