@@ -1,4 +1,4 @@
-# Inferno for Proteomics
+# Inferno for Data Mining
 
 **Inferno** can perform various downstream analyses on large scale datasets from proteomics and genomics experiments.
 
